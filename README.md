@@ -1,6 +1,6 @@
 ## Hi, I'm Kadir Yaşarsoy
 
-**Cybersecurity Support Specialist** · NOC / SOC / SIEM · IAM / PAM · Vulnerability Management<br>
+**Cybersecurity Support Specialist** · NOC / SOC / SIEM · IAM / PAM · Vulnerability Management · Linux Instructor<br>
 Istanbul, Turkey
 
 I work on the defensive side of security: deploying and running SIEM and monitoring stacks, managing privileged access, and scanning for vulnerabilities. I like automating the boring parts with Python. In my spare time I practise offensive security on TryHackMe (**Top 100 in Turkey**, ~100 rooms) and Hack The Box.
@@ -17,6 +17,8 @@ I work on the defensive side of security: deploying and running SIEM and monitor
 
 ### Experience
 
+- **Linux Instructor** · SiberDojo, Kadıköy, Istanbul *(Oct 2026 – Present)*<br>
+  Teach an 8-week, face-to-face, hands-on beginner Linux course: the command line, filesystem, file management, vim, pipes and text filtering, practised on real Linux terminals in every lesson.
 - **Cybersecurity Support Specialist** · Confidenya *(Jan 2026 – May 2026)*<br>
   Deployed Wazuh SIEM and Zabbix across client environments (40+ servers, 100+ endpoints), administered Kron PAM, ran OpenVAS scans and analysed multi-vendor firewall and DLP logs.
 - **Data Analyst (SOC/NOC)** · Karya Teknoloji ve Danışmanlık *(Apr 2023 – Dec 2025)*<br>
